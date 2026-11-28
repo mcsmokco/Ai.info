@@ -1,5 +1,23 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "date": "2026-11-28 17:46 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "date": "2026-11-28 14:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -142,23 +160,5 @@
     "date": "2026-11-24 21:32 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "text": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-    "date": "2026-11-24 21:19 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "text": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-    "date": "2026-11-24 18:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
   }
 ]
