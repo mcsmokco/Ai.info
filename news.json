@@ -2,6 +2,24 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "text": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "date": "2026-11-29 21:54 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "text": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "date": "2026-11-29 21:29 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
     "text": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
     "date": "2026-11-29 15:36 UTC",
@@ -142,23 +160,5 @@
     "date": "2026-11-25 00:12 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "text": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-    "date": "2026-11-24 22:27 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "text": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-    "date": "2026-11-24 21:48 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/"
   }
 ]
