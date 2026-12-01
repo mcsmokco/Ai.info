@@ -2,6 +2,60 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "text": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "date": "2026-12-01 16:30 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "text": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+    "date": "2026-12-01 16:01 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "text": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "date": "2026-12-01 15:10 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "text": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+    "date": "2026-12-01 14:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "text": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "date": "2026-12-01 08:30 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "text": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "date": "2026-12-01 08:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
     "text": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
     "date": "2026-11-30 21:17 UTC",
@@ -106,59 +160,5 @@
     "date": "2026-11-30 14:11 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "text": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-    "date": "2026-11-30 13:47 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "text": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "date": "2026-11-30 08:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/netomi-2026"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "People must remain in control of the future",
-    "text": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "date": "2026-11-30 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "text": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "date": "2026-11-30 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "text": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-    "date": "2026-11-29 21:54 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "text": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-    "date": "2026-11-29 21:29 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
   }
 ]
