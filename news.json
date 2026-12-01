@@ -1,5 +1,149 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "text": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "date": "2026-11-30 21:17 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+    "text": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "date": "2026-11-30 20:09 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "text": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "date": "2026-11-30 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "How agents are reshaping software engineering",
+    "text": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "date": "2026-11-30 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Google backtracks on controversial AI training policy",
+    "text": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "date": "2026-11-30 16:44 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "text": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "date": "2026-11-30 16:15 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "text": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "date": "2026-11-30 15:59 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "text": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "date": "2026-11-30 15:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "text": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "date": "2026-11-30 15:05 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "text": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "date": "2026-11-30 15:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "text": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "date": "2026-11-30 14:23 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "text": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "date": "2026-11-30 14:11 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "text": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "date": "2026-11-30 13:47 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "text": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "date": "2026-11-30 08:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/netomi-2026"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "People must remain in control of the future",
+    "text": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "date": "2026-11-30 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "text": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "date": "2026-11-30 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -16,149 +160,5 @@
     "date": "2026-11-29 21:29 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "text": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "date": "2026-11-29 15:36 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "date": "2026-11-28 20:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "date": "2026-11-28 17:46 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "date": "2026-11-28 14:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "text": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "date": "2026-11-26 20:03 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "text": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "date": "2026-11-26 16:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "text": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-    "date": "2026-11-25 22:44 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "text": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "date": "2026-11-25 20:03 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "text": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-    "date": "2026-11-25 19:54 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "text": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-    "date": "2026-11-25 19:44 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "text": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-    "date": "2026-11-25 18:11 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "text": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-    "date": "2026-11-25 17:35 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "text": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished",
-    "date": "2026-11-25 15:41 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "text": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-    "date": "2026-11-25 14:10 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "text": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-    "date": "2026-11-25 13:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "text": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits",
-    "date": "2026-11-25 00:12 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/"
   }
 ]
