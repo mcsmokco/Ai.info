@@ -1,5 +1,140 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "text": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "date": "2026-12-02 13:01 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Motional goes driverless in Las Vegas",
+    "text": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "date": "2026-12-02 13:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "text": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "date": "2026-12-02 13:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "text": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "date": "2026-12-01 23:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "text": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "date": "2026-12-01 23:25 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "text": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "date": "2026-12-01 21:31 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "text": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+    "date": "2026-12-01 21:21 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "text": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "date": "2026-12-01 20:50 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "text": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "date": "2026-12-01 20:16 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Meta’s Muse Charm is officially on sale",
+    "text": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "date": "2026-12-01 20:11 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "text": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "date": "2026-12-01 18:59 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "date": "2026-12-01 17:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "text": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+    "date": "2026-12-01 17:15 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-01 17:01 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "text": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "date": "2026-12-01 16:58 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -25,140 +160,5 @@
     "date": "2026-12-01 15:10 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "text": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-    "date": "2026-12-01 14:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "text": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-    "date": "2026-12-01 08:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "text": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "date": "2026-12-01 08:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "text": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "date": "2026-11-30 21:17 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-    "text": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "date": "2026-11-30 20:09 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "text": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "date": "2026-11-30 17:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "How agents are reshaping software engineering",
-    "text": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-    "date": "2026-11-30 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Google backtracks on controversial AI training policy",
-    "text": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "date": "2026-11-30 16:44 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "text": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "date": "2026-11-30 16:15 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "text": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "date": "2026-11-30 15:59 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "text": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "date": "2026-11-30 15:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "text": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "date": "2026-11-30 15:05 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "text": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "date": "2026-11-30 15:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "text": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "date": "2026-11-30 14:23 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "text": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "date": "2026-11-30 14:11 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
   }
 ]
