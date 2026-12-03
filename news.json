@@ -2,7 +2,151 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "text": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "date": "2026-12-03 16:40 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "text": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "date": "2026-12-03 16:27 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "text": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "date": "2026-12-03 15:48 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "text": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "date": "2026-12-03 15:17 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "text": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "date": "2026-12-03 14:20 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "date": "2026-12-03 14:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/intuit"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "text": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "date": "2026-12-03 02:10 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "text": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "date": "2026-12-02 20:46 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "The demand for frontier intelligence",
+    "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "date": "2026-12-02 20:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "date": "2026-12-02 20:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "text": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "date": "2026-12-02 19:29 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "text": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "date": "2026-12-02 17:02 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "text": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+    "date": "2026-12-02 16:55 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "text": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "date": "2026-12-02 16:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "text": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+    "date": "2026-12-02 14:35 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "text": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+    "date": "2026-12-02 14:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
     "text": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
     "date": "2026-12-02 13:01 UTC",
     "source": "TechCrunch",
@@ -16,149 +160,5 @@
     "date": "2026-12-02 13:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "text": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-    "date": "2026-12-02 13:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "text": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "date": "2026-12-01 23:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "text": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-    "date": "2026-12-01 23:25 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "text": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "date": "2026-12-01 21:31 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "text": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "date": "2026-12-01 21:21 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "text": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "date": "2026-12-01 20:50 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "text": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "date": "2026-12-01 20:16 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Meta’s Muse Charm is officially on sale",
-    "text": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "date": "2026-12-01 20:11 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "text": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-    "date": "2026-12-01 18:59 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "date": "2026-12-01 17:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-    "text": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "date": "2026-12-01 17:15 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-01 17:01 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "text": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "date": "2026-12-01 16:58 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "text": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "date": "2026-12-01 16:30 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "text": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-    "date": "2026-12-01 16:01 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "text": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-    "date": "2026-12-01 15:10 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
   }
 ]
