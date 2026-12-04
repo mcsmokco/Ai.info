@@ -2,6 +2,78 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "text": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "date": "2026-12-04 00:35 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "text": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "date": "2026-12-04 00:14 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "text": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "date": "2026-12-03 22:22 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "text": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "date": "2026-12-03 19:59 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "text": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "date": "2026-12-03 19:52 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "text": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "date": "2026-12-03 18:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "text": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "date": "2026-12-03 17:36 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "The latest AI news we announced in November 2026",
+    "text": "Here are Google’s latest AI updates from November 2026",
+    "date": "2026-12-03 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "text": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
     "date": "2026-12-03 16:40 UTC",
@@ -21,7 +93,7 @@
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-    "text": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "text": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
     "date": "2026-12-03 15:48 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
@@ -56,109 +128,37 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "text": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "date": "2026-12-03 14:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How we measure alignment",
+    "text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "date": "2026-12-03 12:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-we-measure-alignment"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "date": "2026-12-03 08:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/pillsbury"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
     "text": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
     "date": "2026-12-03 02:10 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "text": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "date": "2026-12-02 20:46 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "The demand for frontier intelligence",
-    "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "date": "2026-12-02 20:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-    "date": "2026-12-02 20:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "text": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "date": "2026-12-02 19:29 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "text": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "date": "2026-12-02 17:02 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "text": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-    "date": "2026-12-02 16:55 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "text": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-    "date": "2026-12-02 16:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "text": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-    "date": "2026-12-02 14:35 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "text": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-    "date": "2026-12-02 14:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "text": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-    "date": "2026-12-02 13:01 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Motional goes driverless in Las Vegas",
-    "text": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "date": "2026-12-02 13:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
   }
 ]
