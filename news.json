@@ -1,5 +1,23 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Expanding AI access for California’s public servants",
+    "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "date": "2026-12-04 16:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "text": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "date": "2026-12-04 13:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -142,23 +160,5 @@
     "date": "2026-12-03 12:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/how-we-measure-alignment"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge",
-    "text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-    "date": "2026-12-03 08:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/pillsbury"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "text": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "date": "2026-12-03 02:10 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   }
 ]
