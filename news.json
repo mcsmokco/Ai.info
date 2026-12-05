@@ -2,6 +2,24 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Jensen Huang does not recall",
+    "text": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "date": "2026-12-05 16:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "date": "2026-12-05 09:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "text": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
     "date": "2026-12-05 01:29 UTC",
@@ -142,23 +160,5 @@
     "date": "2026-12-03 17:00 UTC",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "text": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-    "date": "2026-12-03 16:40 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-    "text": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-    "date": "2026-12-03 16:27 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
   }
 ]
