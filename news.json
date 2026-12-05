@@ -2,6 +2,42 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "text": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "date": "2026-12-05 00:14 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "text": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "date": "2026-12-04 22:07 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "text": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "date": "2026-12-04 21:02 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "text": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "date": "2026-12-04 18:52 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "Expanding AI access for California’s public servants",
     "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
     "date": "2026-12-04 16:00 UTC",
@@ -34,6 +70,15 @@
     "date": "2026-12-04 00:14 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "date": "2026-12-04 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
     "cat": "business",
@@ -115,50 +160,5 @@
     "date": "2026-12-03 15:48 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-    "text": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-    "date": "2026-12-03 15:17 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "text": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-    "date": "2026-12-03 14:20 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-    "date": "2026-12-03 14:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/intuit"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "text": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-    "date": "2026-12-03 14:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How we measure alignment",
-    "text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-    "date": "2026-12-03 12:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/how-we-measure-alignment"
   }
 ]
