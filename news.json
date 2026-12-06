@@ -2,6 +2,33 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "text": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "date": "2026-12-06 21:42 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "text": "This was probably inevitable.",
+    "date": "2026-12-06 21:03 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "text": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "date": "2026-12-06 20:29 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "text": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
     "date": "2026-12-06 16:32 UTC",
@@ -133,32 +160,5 @@
     "date": "2026-12-04 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "text": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "date": "2026-12-03 22:22 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "text": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "date": "2026-12-03 19:59 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "text": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "date": "2026-12-03 19:52 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
   }
 ]
