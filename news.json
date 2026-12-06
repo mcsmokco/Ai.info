@@ -1,5 +1,23 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "text": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "date": "2026-12-05 20:22 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "text": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "date": "2026-12-05 18:51 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Jensen Huang does not recall",
@@ -142,23 +160,5 @@
     "date": "2026-12-03 18:00 UTC",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "text": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "date": "2026-12-03 17:36 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "The latest AI news we announced in November 2026",
-    "text": "Here are Google’s latest AI updates from November 2026",
-    "date": "2026-12-03 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
   }
 ]
