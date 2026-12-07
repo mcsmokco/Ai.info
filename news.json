@@ -1,5 +1,32 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "text": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "date": "2026-12-07 14:09 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Cohere updates its open-source transcription model, launches a nano version",
+    "text": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+    "date": "2026-12-07 14:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "text": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "date": "2026-12-07 13:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -133,32 +160,5 @@
     "date": "2026-12-04 13:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "text": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "date": "2026-12-04 00:35 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "text": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "date": "2026-12-04 00:14 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "date": "2026-12-04 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   }
 ]
