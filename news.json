@@ -1,5 +1,50 @@
 [
   {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "text": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "date": "2026-12-07 23:21 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "text": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "date": "2026-12-07 21:23 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "text": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "date": "2026-12-07 20:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "text": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "date": "2026-12-07 18:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "text": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "date": "2026-12-07 15:47 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Tesla, SpaceX call off merger over disagreements on valuation",
@@ -11,8 +56,8 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Cohere updates its open-source transcription model, launches a nano version",
-    "text": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "text": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
     "date": "2026-12-07 14:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
@@ -20,7 +65,7 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
     "text": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
     "date": "2026-12-07 13:00 UTC",
     "source": "TechCrunch",
@@ -38,7 +83,7 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
     "text": "This was probably inevitable.",
     "date": "2026-12-06 21:03 UTC",
     "source": "TechCrunch",
@@ -57,7 +102,7 @@
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "text": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "text": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
     "date": "2026-12-06 16:32 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
@@ -115,50 +160,5 @@
     "date": "2026-12-05 00:14 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "text": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-    "date": "2026-12-04 22:07 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "text": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "date": "2026-12-04 21:02 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "text": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-    "date": "2026-12-04 18:52 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Expanding AI access for California’s public servants",
-    "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "date": "2026-12-04 16:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/expanding-ai-access-california-government"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "text": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "date": "2026-12-04 13:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
   }
 ]
