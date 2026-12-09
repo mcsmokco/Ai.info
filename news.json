@@ -1,164 +1,164 @@
 [
   {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "text": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-    "date": "2026-12-08 14:00 UTC",
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "text": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "date": "2026-12-08 23:54 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "text": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how ",
-    "date": "2026-12-08 11:00 UTC",
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "text": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "date": "2026-12-08 23:06 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "text": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "date": "2026-12-08 20:32 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "text": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "date": "2026-12-08 20:08 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
   },
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "text": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "date": "2026-12-08 05:00 UTC",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "text": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "date": "2026-12-08 19:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "text": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "date": "2026-12-08 18:04 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "text": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "date": "2026-12-08 18:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "date": "2026-12-08 18:00 UTC",
     "source": "OpenAI",
-    "url": "https://openai.com/index/millennium-expands-openai-access"
+    "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "text": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+    "date": "2026-12-08 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "text": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "date": "2026-12-08 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "text": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "date": "2026-12-08 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "text": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "date": "2026-12-08 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "text": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "date": "2026-12-08 16:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "text": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-    "date": "2026-12-07 23:21 UTC",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "text": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "date": "2026-12-08 16:00 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "text": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-    "date": "2026-12-07 21:23 UTC",
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "text": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+    "date": "2026-12-08 15:47 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "text": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-    "date": "2026-12-07 20:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "text": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-    "date": "2026-12-07 18:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
   },
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "text": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-    "date": "2026-12-07 15:47 UTC",
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "text": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "date": "2026-12-08 15:41 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "text": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-    "date": "2026-12-07 14:09 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
   },
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "text": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "date": "2026-12-07 14:00 UTC",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "text": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "date": "2026-12-08 15:01 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "text": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "date": "2026-12-07 13:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "text": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "date": "2026-12-06 21:42 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-    "text": "This was probably inevitable.",
-    "date": "2026-12-06 21:03 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "text": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "date": "2026-12-06 20:29 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "text": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-    "date": "2026-12-06 16:32 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "text": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "date": "2026-12-05 20:22 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "text": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "date": "2026-12-05 18:51 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Jensen Huang does not recall",
-    "text": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-    "date": "2026-12-05 16:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-08 14:20 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
   }
 ]
