@@ -1,5 +1,113 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "text": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "date": "2026-12-10 18:49 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "New updates to SynthID Detector",
+    "text": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "date": "2026-12-10 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "text": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "date": "2026-12-10 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "text": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "date": "2026-12-10 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "text": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "date": "2026-12-10 16:39 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "text": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "date": "2026-12-10 16:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "text": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+    "date": "2026-12-10 16:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "text": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "date": "2026-12-10 15:20 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Investing in San Francisco",
+    "text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "date": "2026-12-10 15:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "text": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+    "date": "2026-12-10 14:58 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Honoring human rights defenders",
+    "text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "date": "2026-12-10 14:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "text": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "date": "2026-12-10 13:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -52,113 +160,5 @@
     "date": "2026-12-09 21:48 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "text": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "date": "2026-12-09 21:17 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "text": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-    "date": "2026-12-09 20:53 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "AI’s Jevons paradox may be losing steam",
-    "text": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-    "date": "2026-12-09 20:04 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "text": "Anthropic is also releasing a curated page of public artifacts.",
-    "date": "2026-12-09 19:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "text": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "date": "2026-12-09 18:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "text": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-    "date": "2026-12-09 17:50 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "text": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "date": "2026-12-09 17:47 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "text": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "date": "2026-12-09 17:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "text": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-    "date": "2026-12-09 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "text": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "date": "2026-12-09 16:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "date": "2026-12-09 16:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "text": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "date": "2026-12-09 15:25 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
   }
 ]
