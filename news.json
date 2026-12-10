@@ -1,164 +1,164 @@
 [
   {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "text": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught ",
-    "date": "2026-12-09 12:00 UTC",
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "text": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "date": "2026-12-10 02:00 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "text": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "date": "2026-12-08 23:54 UTC",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "text": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "date": "2026-12-10 00:38 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "text": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-    "date": "2026-12-08 23:06 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "text": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "date": "2026-12-09 22:30 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "text": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-    "date": "2026-12-08 20:32 UTC",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "text": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "date": "2026-12-09 22:26 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "text": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-    "date": "2026-12-08 20:08 UTC",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "text": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "date": "2026-12-09 22:19 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "text": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "date": "2026-12-08 19:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "text": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-    "date": "2026-12-08 18:04 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "text": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-    "date": "2026-12-08 18:00 UTC",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "text": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "date": "2026-12-09 21:48 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "text": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "date": "2026-12-09 21:17 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "text": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "date": "2026-12-09 20:53 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "text": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "date": "2026-12-09 20:04 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
   },
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "date": "2026-12-08 18:00 UTC",
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "text": "Anthropic is also releasing a curated page of public artifacts.",
+    "date": "2026-12-09 19:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "text": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "date": "2026-12-09 18:00 UTC",
     "source": "OpenAI",
-    "url": "https://openai.com/index/vulnerability-response-with-ai"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "text": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-    "date": "2026-12-08 17:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "text": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-    "date": "2026-12-08 17:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "text": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-    "date": "2026-12-08 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "text": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "date": "2026-12-08 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-    "text": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-    "date": "2026-12-08 16:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "text": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "date": "2026-12-08 16:00 UTC",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "text": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "date": "2026-12-09 17:50 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "text": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "date": "2026-12-09 17:47 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "text": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "date": "2026-12-09 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Nvidia keeps finding out about chip diversion from journalists",
-    "text": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-    "date": "2026-12-08 15:47 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "text": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "date": "2026-12-09 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
   },
   {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Roblox brings its AI game-creation tool Build to the US",
-    "text": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
-    "date": "2026-12-08 15:41 UTC",
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "text": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "date": "2026-12-09 16:30 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
   },
   {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "text": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "date": "2026-12-08 15:01 UTC",
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "date": "2026-12-09 16:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "text": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "date": "2026-12-09 15:25 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
   }
 ]
