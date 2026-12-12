@@ -2,6 +2,15 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "text": "OpenAI reportedly missed most of its revenue targets in November.",
+    "date": "2026-12-12 17:27 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "text": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
     "date": "2026-12-12 00:11 UTC",
@@ -52,6 +61,15 @@
     "date": "2026-12-11 15:59 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Easing power grid congestion",
+    "text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "date": "2026-12-11 14:59 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   },
   {
     "cat": "agents",
@@ -110,6 +128,15 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Accurate, robust transcription for real-world audio",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-10 17:06 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "New updates to SynthID Detector",
     "text": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
     "date": "2026-12-10 17:00 UTC",
@@ -133,32 +160,5 @@
     "date": "2026-12-10 17:00 UTC",
     "source": "Google AI",
     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "text": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-    "date": "2026-12-10 16:39 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "text": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-    "date": "2026-12-10 16:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "text": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-    "date": "2026-12-10 16:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
   }
 ]
