@@ -1,5 +1,59 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "text": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "date": "2026-12-12 00:11 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "text": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "date": "2026-12-11 20:57 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "date": "2026-12-11 19:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "text": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "date": "2026-12-11 16:10 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "text": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "date": "2026-12-11 16:05 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Jensen Huang had another bad day in Congress",
+    "text": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "date": "2026-12-11 15:59 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -12,10 +66,19 @@
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "text": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "text": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
     "date": "2026-12-11 00:55 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "date": "2026-12-11 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
   },
   {
     "cat": "business",
@@ -43,15 +106,6 @@
     "date": "2026-12-10 18:49 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Accurate, robust transcription for real-world audio",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-10 17:06 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
   },
   {
     "cat": "business",
@@ -106,59 +160,5 @@
     "date": "2026-12-10 16:00 UTC",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "text": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-    "date": "2026-12-10 15:20 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Investing in San Francisco",
-    "text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "date": "2026-12-10 15:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "text": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-    "date": "2026-12-10 14:58 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Honoring human rights defenders",
-    "text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "date": "2026-12-10 14:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/honoring-human-rights-defenders"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "text": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "date": "2026-12-10 13:59 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "text": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-    "date": "2026-12-10 13:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
   }
 ]
