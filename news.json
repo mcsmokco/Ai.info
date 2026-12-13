@@ -1,5 +1,23 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "text": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "date": "2026-12-12 20:50 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "text": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "date": "2026-12-12 18:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "OpenAI reportedly sees major revenue slowdown",
@@ -63,15 +81,6 @@
     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
   },
   {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Easing power grid congestion",
-    "text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "date": "2026-12-11 14:59 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-  },
-  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -124,15 +133,6 @@
     "date": "2026-12-10 18:49 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Accurate, robust transcription for real-world audio",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-10 17:06 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
   },
   {
     "cat": "business",
