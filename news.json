@@ -1,5 +1,122 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "text": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "date": "2026-12-15 00:46 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "text": "Perplexity's pivot to enterprise AI is working.",
+    "date": "2026-12-14 20:41 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "date": "2026-12-14 20:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/norad-tracks-santa-2026"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "text": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "date": "2026-12-14 19:38 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "text": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "date": "2026-12-14 19:32 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Meet Skydive",
+    "text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "date": "2026-12-14 18:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Is insurance the answer?",
+    "text": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "date": "2026-12-14 18:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/is-insurance-the-answer"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "text": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "date": "2026-12-14 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "text": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "date": "2026-12-14 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "text": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "date": "2026-12-14 12:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/preserving-human-understanding"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How teams across MIXI build software with Codex",
+    "text": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "date": "2026-12-14 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mixi-codex"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "text": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "date": "2026-12-14 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "text": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "date": "2026-12-14 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -20,11 +137,11 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
     "text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
     "date": "2026-12-13 16:00 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
   },
   {
     "cat": "tools",
@@ -38,127 +155,10 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Google may have paused its work with data labeling startup Mercor",
+    "title": "Google may have paused its work with data-labeling startup Mercor",
     "text": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "date": "2026-12-12 20:50 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "text": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "date": "2026-12-12 18:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "text": "OpenAI reportedly missed most of its revenue targets in November.",
-    "date": "2026-12-12 17:27 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "text": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-    "date": "2026-12-12 00:11 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "text": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "date": "2026-12-11 20:57 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Introducing GPT‑6.3 Astra",
-    "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-    "date": "2026-12-11 19:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "text": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "date": "2026-12-11 16:10 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "text": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "date": "2026-12-11 16:05 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Jensen Huang had another bad day in Congress",
-    "text": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-    "date": "2026-12-11 15:59 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Easing power grid congestion",
-    "text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "date": "2026-12-11 14:59 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "text": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "date": "2026-12-11 07:41 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "text": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "date": "2026-12-11 00:55 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "date": "2026-12-11 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "text": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-    "date": "2026-12-10 21:20 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
   }
 ]
