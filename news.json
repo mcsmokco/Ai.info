@@ -1,5 +1,32 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "text": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "date": "2026-12-16 14:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "text": "Muse app will be available only on iOS in India at launch",
+    "date": "2026-12-16 03:42 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "text": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "date": "2026-12-16 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -56,11 +83,11 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "The judgement bubble",
-    "text": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "date": "2026-12-15 18:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/the-judgement-bubble"
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-15 18:01 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
   },
   {
     "cat": "tools",
@@ -72,6 +99,15 @@
     "url": "https://openai.com/index/dynamic-weird-machine-programming"
   },
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "The judgement bubble",
+    "text": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "date": "2026-12-15 18:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "A more helpful creative agent in Google Flow",
@@ -79,6 +115,15 @@
     "date": "2026-12-15 18:00 UTC",
     "source": "Google AI",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-15 17:53 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
   },
   {
     "cat": "tools",
@@ -115,50 +160,5 @@
     "date": "2026-12-15 14:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "3 things we learned from 60 million AI interactions",
-    "text": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-    "date": "2026-12-15 14:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "text": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-    "date": "2026-12-15 12:41 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "text": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "date": "2026-12-15 12:24 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "text": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "date": "2026-12-15 12:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "text": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-    "date": "2026-12-15 08:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
   }
 ]
