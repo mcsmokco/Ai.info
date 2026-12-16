@@ -2,163 +2,163 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "text": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "date": "2026-12-15 00:46 UTC",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "text": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "date": "2026-12-15 23:48 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "text": "Perplexity's pivot to enterprise AI is working.",
-    "date": "2026-12-14 20:41 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
   },
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-    "date": "2026-12-14 20:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/norad-tracks-santa-2026"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "text": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-    "date": "2026-12-14 19:38 UTC",
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "text": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "date": "2026-12-15 23:35 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   },
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "text": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-    "date": "2026-12-14 19:32 UTC",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "text": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "date": "2026-12-15 21:34 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Meet Skydive",
-    "text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "date": "2026-12-14 18:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/meet-skydive"
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Is insurance the answer?",
-    "text": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-    "date": "2026-12-14 18:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/is-insurance-the-answer"
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "text": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "date": "2026-12-15 20:49 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "text": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-    "date": "2026-12-14 17:00 UTC",
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "text": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+    "date": "2026-12-15 20:28 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "text": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "date": "2026-12-14 17:00 UTC",
+    "title": "AI agents are running into a busywork problem",
+    "text": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "date": "2026-12-15 19:48 UTC",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "text": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-    "date": "2026-12-14 12:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/preserving-human-understanding"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How teams across MIXI build software with Codex",
-    "text": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-    "date": "2026-12-14 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/mixi-codex"
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
   },
   {
     "cat": "business",
     "tag": "أعمال AI",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "text": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-    "date": "2026-12-14 00:00 UTC",
+    "title": "The judgement bubble",
+    "text": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "date": "2026-12-15 18:00 UTC",
     "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+    "url": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Dynamic Weird Machine Programming",
+    "text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "date": "2026-12-15 18:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming"
   },
   {
     "cat": "agents",
     "tag": "وكلاء AI",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "text": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-    "date": "2026-12-14 00:00 UTC",
+    "title": "A more helpful creative agent in Google Flow",
+    "text": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "date": "2026-12-15 18:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "text": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "date": "2026-12-15 17:30 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "text": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "date": "2026-12-15 15:11 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "How scientists really use AI, according to new data",
+    "text": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "date": "2026-12-15 15:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "text": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "date": "2026-12-15 14:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "3 things we learned from 60 million AI interactions",
+    "text": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "date": "2026-12-15 14:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "text": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "date": "2026-12-15 12:41 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "text": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+    "date": "2026-12-15 12:24 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "text": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "date": "2026-12-15 12:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "text": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "date": "2026-12-15 08:00 UTC",
     "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "text": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "date": "2026-12-13 21:51 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Claude users’ biggest request is AI safety",
-    "text": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "date": "2026-12-13 19:33 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-    "text": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "date": "2026-12-13 16:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "text": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "date": "2026-12-13 15:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Google may have paused its work with data-labeling startup Mercor",
-    "text": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "date": "2026-12-12 20:50 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
   }
 ]
