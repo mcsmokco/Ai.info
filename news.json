@@ -2,6 +2,96 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "text": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "date": "2026-12-16 22:01 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "text": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "date": "2026-12-16 20:48 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "text": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "date": "2026-12-16 20:40 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "text": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "date": "2026-12-16 20:38 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "text": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "date": "2026-12-16 19:13 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "text": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "date": "2026-12-16 18:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "text": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "date": "2026-12-16 17:39 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "text": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "date": "2026-12-16 16:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "text": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "date": "2026-12-16 15:54 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "text": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "date": "2026-12-16 15:34 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
     "text": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
     "date": "2026-12-16 14:00 UTC",
@@ -12,7 +102,7 @@
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "text": "Muse app will be available only on iOS in India at launch",
+    "text": "The Muse app will be available only on iOS in India at launch.",
     "date": "2026-12-16 03:42 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
@@ -25,6 +115,15 @@
     "date": "2026-12-16 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "text": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "date": "2026-12-16 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
   },
   {
     "cat": "business",
@@ -61,104 +160,5 @@
     "date": "2026-12-15 20:49 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "text": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-    "date": "2026-12-15 20:28 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "AI agents are running into a busywork problem",
-    "text": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-    "date": "2026-12-15 19:48 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-15 18:01 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Dynamic Weird Machine Programming",
-    "text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "date": "2026-12-15 18:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "The judgement bubble",
-    "text": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "date": "2026-12-15 18:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/the-judgement-bubble"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "A more helpful creative agent in Google Flow",
-    "text": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-    "date": "2026-12-15 18:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-15 17:53 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "text": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-    "date": "2026-12-15 17:30 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "text": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "date": "2026-12-15 15:11 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "How scientists really use AI, according to new data",
-    "text": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-    "date": "2026-12-15 15:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "text": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "date": "2026-12-15 14:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
   }
 ]
