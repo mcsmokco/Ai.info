@@ -1,5 +1,23 @@
 [
   {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "text": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "date": "2026-12-17 01:09 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "text": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "date": "2026-12-17 00:21 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -12,7 +30,7 @@
     "cat": "business",
     "tag": "أعمال AI",
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "text": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "text": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "date": "2026-12-16 20:48 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
@@ -142,23 +160,5 @@
     "date": "2026-12-15 23:35 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "text": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-    "date": "2026-12-15 21:34 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "text": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-    "date": "2026-12-15 20:49 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   }
 ]
