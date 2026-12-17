@@ -1,5 +1,14 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "date": "2026-12-17 04:53 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+  },
+  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -54,6 +63,15 @@
     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
   },
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-16 20:03 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -79,6 +97,15 @@
     "date": "2026-12-16 17:39 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-16 16:00 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
   },
   {
     "cat": "tools",
@@ -133,32 +160,5 @@
     "date": "2026-12-16 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "text": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-    "date": "2026-12-16 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "text": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "date": "2026-12-15 23:48 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "text": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "date": "2026-12-15 23:35 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   }
 ]
