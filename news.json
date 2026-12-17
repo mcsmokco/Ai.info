@@ -2,6 +2,33 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "text": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+    "date": "2026-12-17 15:21 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+    "text": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+    "date": "2026-12-17 14:30 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "What artists taught us about creative tools in 2026",
+    "text": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "date": "2026-12-17 14:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "How Higgsfield built a fast-growing business around AI video",
     "text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
     "date": "2026-12-17 04:53 UTC",
@@ -25,6 +52,15 @@
     "date": "2026-12-17 00:21 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "date": "2026-12-17 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/perfectted"
   },
   {
     "cat": "tools",
@@ -124,41 +160,5 @@
     "date": "2026-12-16 15:54 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-    "text": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-    "date": "2026-12-16 15:34 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "text": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-    "date": "2026-12-16 14:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "text": "The Muse app will be available only on iOS in India at launch.",
-    "date": "2026-12-16 03:42 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "text": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "date": "2026-12-16 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   }
 ]
