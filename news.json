@@ -2,6 +2,105 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "text": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "date": "2026-12-17 19:55 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "text": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a re",
+    "date": "2026-12-17 19:30 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "text": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "date": "2026-12-17 18:29 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "text": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "date": "2026-12-17 18:09 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "text": "The same model powering Muse's voice interactions is now available to developers.",
+    "date": "2026-12-17 18:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "text": "Claude can also now live translate a conversation with another person",
+    "date": "2026-12-17 18:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "text": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "date": "2026-12-17 17:42 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "text": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "date": "2026-12-17 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Global post-election report",
+    "text": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "date": "2026-12-17 17:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/global-post-election-report"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "text": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "date": "2026-12-17 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "text": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "date": "2026-12-17 17:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
     "text": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
     "date": "2026-12-17 15:21 UTC",
@@ -61,104 +160,5 @@
     "date": "2026-12-17 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/business/customer-stories/perfectted"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "text": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-    "date": "2026-12-16 22:01 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "text": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-    "date": "2026-12-16 20:48 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "text": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "date": "2026-12-16 20:40 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "text": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-    "date": "2026-12-16 20:38 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-16 20:03 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "text": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-    "date": "2026-12-16 19:13 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "text": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-    "date": "2026-12-16 18:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "text": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-    "date": "2026-12-16 17:39 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-16 16:00 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "text": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-    "date": "2026-12-16 16:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-    "text": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "date": "2026-12-16 15:54 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
   }
 ]
