@@ -2,6 +2,33 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "text": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "date": "2026-12-17 22:16 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "text": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "date": "2026-12-17 20:58 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "text": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "date": "2026-12-17 20:52 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
     "text": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "date": "2026-12-17 19:55 UTC",
@@ -133,32 +160,5 @@
     "date": "2026-12-17 04:53 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "text": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-    "date": "2026-12-17 01:09 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "text": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-    "date": "2026-12-17 00:21 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-    "date": "2026-12-17 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/perfectted"
   }
 ]
