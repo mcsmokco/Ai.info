@@ -1,5 +1,23 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "date": "2026-12-18 01:32 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "text": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "date": "2026-12-18 01:02 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -142,23 +160,5 @@
     "date": "2026-12-17 14:30 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "What artists taught us about creative tools in 2026",
-    "text": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-    "date": "2026-12-17 14:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "text": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-    "date": "2026-12-17 04:53 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   }
 ]
