@@ -1,5 +1,23 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "text": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "date": "2026-12-18 22:19 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "text": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "date": "2026-12-18 20:48 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "OpenAI adds live video chat to ChatGPT",
@@ -7,6 +25,24 @@
     "date": "2026-12-18 16:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "text": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "date": "2026-12-18 16:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "date": "2026-12-18 11:30 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/human-oversight-of-ai-research"
   },
   {
     "cat": "tools",
@@ -43,6 +79,15 @@
     "date": "2026-12-18 01:02 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "From better models to faster inference with Etched",
+    "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "date": "2026-12-18 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/faster-inference-with-etched"
   },
   {
     "cat": "tools",
@@ -101,7 +146,7 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "text": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
     "date": "2026-12-17 18:29 UTC",
     "source": "TechCrunch",
@@ -115,50 +160,5 @@
     "date": "2026-12-17 18:09 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "text": "The same model powering Muse's voice interactions is now available to developers.",
-    "date": "2026-12-17 18:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "text": "Claude can also now live translate a conversation with another person",
-    "date": "2026-12-17 18:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "text": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-    "date": "2026-12-17 17:42 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "text": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "date": "2026-12-17 17:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Global post-election report",
-    "text": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-    "date": "2026-12-17 17:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/global-post-election-report"
   }
 ]
