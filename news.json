@@ -2,8 +2,35 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "text": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "date": "2026-12-18 16:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "date": "2026-12-18 08:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "date": "2026-12-18 08:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "date": "2026-12-18 01:32 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
@@ -18,10 +45,19 @@
     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
   },
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Market beyond your means",
+    "text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "date": "2026-12-18 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/market-beyond-your-means"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "text": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "text": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
     "date": "2026-12-17 22:16 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
@@ -39,7 +75,7 @@
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "text": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "text": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "date": "2026-12-17 20:52 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
@@ -48,7 +84,7 @@
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "text": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "text": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "date": "2026-12-17 19:55 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
@@ -56,8 +92,8 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "Small pipes could be a big business—if Autofac can automate it",
-    "text": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a re",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
+    "text": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a r",
     "date": "2026-12-17 19:30 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
@@ -124,41 +160,5 @@
     "date": "2026-12-17 17:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/global-post-election-report"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "text": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "date": "2026-12-17 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "text": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "date": "2026-12-17 17:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "text": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "date": "2026-12-17 15:21 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "text": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "date": "2026-12-17 14:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
   }
 ]
