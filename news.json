@@ -1,5 +1,23 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "text": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "date": "2026-12-19 20:43 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "text": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "date": "2026-12-19 20:05 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -142,23 +160,5 @@
     "date": "2026-12-17 20:58 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "text": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-    "date": "2026-12-17 20:52 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "text": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-    "date": "2026-12-17 19:55 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
   }
 ]
