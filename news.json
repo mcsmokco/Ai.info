@@ -2,6 +2,15 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "text": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "date": "2026-12-18 23:43 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "text": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "date": "2026-12-18 22:19 UTC",
@@ -83,11 +92,20 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
-    "title": "From better models to faster inference with Etched",
-    "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "date": "2026-12-18 00:00 UTC",
     "source": "OpenAI",
-    "url": "https://openai.com/index/faster-inference-with-etched"
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "text": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "date": "2026-12-18 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/qodo"
   },
   {
     "cat": "tools",
@@ -97,6 +115,15 @@
     "date": "2026-12-18 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/market-beyond-your-means"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "From better models to faster inference with Etched",
+    "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "date": "2026-12-18 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/faster-inference-with-etched"
   },
   {
     "cat": "business",
@@ -133,32 +160,5 @@
     "date": "2026-12-17 19:55 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Small pipes could be a big business — if Autofac can automate it",
-    "text": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a r",
-    "date": "2026-12-17 19:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "text": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "date": "2026-12-17 18:29 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "text": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-    "date": "2026-12-17 18:09 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
   }
 ]
