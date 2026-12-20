@@ -2,6 +2,24 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "text": "\"If it replaces human creativity, then there's a problem.\"",
+    "date": "2026-12-20 21:48 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "US Senate passes new chip export controls",
+    "text": "The House could take up the bill on Monday.",
+    "date": "2026-12-20 21:05 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
     "text": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
     "date": "2026-12-20 17:26 UTC",
@@ -142,23 +160,5 @@
     "date": "2026-12-18 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/business/customer-stories/qodo"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Market beyond your means",
-    "text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "date": "2026-12-18 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/market-beyond-your-means"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "From better models to faster inference with Etched",
-    "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "date": "2026-12-18 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/faster-inference-with-etched"
   }
 ]
