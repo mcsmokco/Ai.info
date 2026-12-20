@@ -1,5 +1,23 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "text": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "date": "2026-12-20 17:26 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "text": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "date": "2026-12-20 16:10 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -142,23 +160,5 @@
     "date": "2026-12-18 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/faster-inference-with-etched"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "text": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "date": "2026-12-17 22:16 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "text": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "date": "2026-12-17 20:58 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   }
 ]
