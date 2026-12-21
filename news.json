@@ -1,5 +1,68 @@
 [
   {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+    "text": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+    "date": "2026-12-21 17:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+    "text": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "date": "2026-12-21 16:42 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "text": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "date": "2026-12-21 14:52 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "date": "2026-12-21 14:34 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Introducing OpenAI Voyager",
+    "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "date": "2026-12-21 14:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/voyager"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "date": "2026-12-21 06:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/gpt-ada-physics"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "The next generation of game development",
+    "text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "date": "2026-12-21 05:44 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/next-generation-game-development"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -97,68 +160,5 @@
     "date": "2026-12-18 16:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "text": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-    "date": "2026-12-18 16:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "date": "2026-12-18 11:30 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/human-oversight-of-ai-research"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "date": "2026-12-18 08:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "date": "2026-12-18 08:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "text": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "date": "2026-12-18 01:32 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "text": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "date": "2026-12-18 01:02 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "date": "2026-12-18 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
   }
 ]
