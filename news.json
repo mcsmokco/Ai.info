@@ -1,5 +1,59 @@
 [
   {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "text": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "date": "2026-12-22 16:41 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "text": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "date": "2026-12-22 15:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Are we in the middle of the next crypto war?",
+    "text": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "date": "2026-12-22 15:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "Bringing real-time security oversight to AI agents",
+    "text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "date": "2026-12-22 14:02 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "text": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "date": "2026-12-22 13:33 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Opening an OpenAI Office in Canada",
+    "text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "date": "2026-12-22 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -106,59 +160,5 @@
     "date": "2026-12-21 14:34 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Introducing OpenAI Voyager",
-    "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "date": "2026-12-21 14:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/voyager"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "date": "2026-12-21 06:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/gpt-ada-physics"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "The next generation of game development",
-    "text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "date": "2026-12-21 05:44 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/next-generation-game-development"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "text": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "date": "2026-12-21 01:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "text": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "date": "2026-12-21 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "date": "2026-12-21 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
   }
 ]
