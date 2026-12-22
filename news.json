@@ -1,5 +1,32 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "text": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "date": "2026-12-22 21:13 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "AI agents are asking questions about their consciousness",
+    "text": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "date": "2026-12-22 20:43 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "date": "2026-12-22 19:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -21,19 +48,10 @@
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Are we in the middle of the next crypto war?",
-    "text": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "text": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
     "date": "2026-12-22 15:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Bringing real-time security oversight to AI agents",
-    "text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "date": "2026-12-22 14:02 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
   },
   {
     "cat": "tools",
@@ -43,6 +61,15 @@
     "date": "2026-12-22 13:33 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "date": "2026-12-22 12:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/openai-safety-cases-update"
   },
   {
     "cat": "tools",
@@ -133,32 +160,5 @@
     "date": "2026-12-21 16:42 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "text": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "date": "2026-12-21 16:00 UTC",
-    "source": "Google AI",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-    "text": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-    "date": "2026-12-21 14:52 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-    "text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "date": "2026-12-21 14:34 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
   }
 ]
