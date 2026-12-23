@@ -2,6 +2,24 @@
   {
     "cat": "tools",
     "tag": "أدوات AI",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "text": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "date": "2026-12-23 16:43 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Animating worlds",
+    "text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "date": "2026-12-23 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/animating-worlds"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "text": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
     "date": "2026-12-22 21:13 UTC",
@@ -142,23 +160,5 @@
     "date": "2026-12-21 18:05 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "text": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "date": "2026-12-21 17:42 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "text": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "date": "2026-12-21 17:00 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
   }
 ]
