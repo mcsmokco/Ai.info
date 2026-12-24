@@ -1,5 +1,14 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "date": "2026-12-23 22:19 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
     "cat": "agents",
     "tag": "وكلاء AI",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -25,6 +34,15 @@
     "date": "2026-12-23 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/animating-worlds"
+  },
+  {
+    "cat": "agents",
+    "tag": "وكلاء AI",
+    "title": "A Sonnet for Another Machine",
+    "text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "date": "2026-12-23 00:00 UTC",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
   },
   {
     "cat": "tools",
@@ -142,23 +160,5 @@
     "date": "2026-12-21 20:14 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "text": "Pricing will remain the same for both models.",
-    "date": "2026-12-21 19:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "text": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "date": "2026-12-21 18:13 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
   }
 ]
