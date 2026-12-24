@@ -18,6 +18,15 @@
     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   },
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "text": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "date": "2026-12-23 18:12 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -151,14 +160,5 @@
     "date": "2026-12-21 21:35 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "text": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "date": "2026-12-21 20:14 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
   }
 ]
