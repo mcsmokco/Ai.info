@@ -1,5 +1,23 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "Why tech made us feel insane this year",
+    "text": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "date": "2026-12-24 16:01 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "date": "2026-12-24 15:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -142,23 +160,5 @@
     "date": "2026-12-22 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "text": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "date": "2026-12-21 21:55 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "text": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "date": "2026-12-21 21:35 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   }
 ]
