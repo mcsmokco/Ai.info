@@ -2,11 +2,38 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "text": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "date": "2026-12-27 22:15 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "text": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "date": "2026-12-27 19:32 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "Asia-Pacific ends 2026 on high cyber alert",
     "text": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
     "date": "2026-12-27 17:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-27 14:50 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   },
   {
     "cat": "business",
@@ -133,32 +160,5 @@
     "date": "2026-12-22 20:43 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "date": "2026-12-22 19:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/chatgpt-financial-services-updates"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "text": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "date": "2026-12-22 16:41 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "text": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "date": "2026-12-22 15:45 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
   }
 ]
