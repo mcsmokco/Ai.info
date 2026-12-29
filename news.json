@@ -2,6 +2,42 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "text": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "date": "2026-12-29 16:05 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "text": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "date": "2026-12-29 15:45 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "60 of our biggest announcements in 2026",
+    "text": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "date": "2026-12-29 15:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "The latest AI news we announced in December 2026",
+    "text": "Here are Google’s latest AI updates from December 2026",
+    "date": "2026-12-29 15:00 UTC",
+    "source": "Google AI",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "text": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "date": "2026-12-28 22:30 UTC",
@@ -124,41 +160,5 @@
     "date": "2026-12-23 22:19 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "text": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "date": "2026-12-23 18:51 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "text": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "date": "2026-12-23 18:12 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "text": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "date": "2026-12-23 16:43 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Animating worlds",
-    "text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-    "date": "2026-12-23 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/animating-worlds"
   }
 ]
