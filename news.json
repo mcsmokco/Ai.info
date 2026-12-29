@@ -1,5 +1,23 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "text": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "date": "2026-12-28 22:30 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Can a word-guessing game keep AI under control?",
+    "text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "date": "2026-12-28 21:27 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -16,15 +34,6 @@
     "date": "2026-12-28 16:00 UTC",
     "source": "Google AI",
     "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Can a word-guessing game keep AI under control?",
-    "text": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "date": "2026-12-28 08:55 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
   },
   {
     "cat": "business",
@@ -151,14 +160,5 @@
     "date": "2026-12-23 00:00 UTC",
     "source": "OpenAI",
     "url": "https://openai.com/index/animating-worlds"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "A Sonnet for Another Machine",
-    "text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "date": "2026-12-23 00:00 UTC",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
   }
 ]
