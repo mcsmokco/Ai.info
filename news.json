@@ -1,5 +1,14 @@
 [
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "text": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "date": "2026-12-30 15:27 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -126,6 +135,15 @@
     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
   },
   {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
+    "date": "2026-12-27 14:50 UTC",
+    "source": "Google DeepMind",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
     "cat": "business",
     "tag": "أعمال AI",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -142,23 +160,5 @@
     "date": "2026-12-26 18:25 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "text": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "date": "2026-12-25 23:25 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-  },
-  {
-    "cat": "agents",
-    "tag": "وكلاء AI",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "text": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "date": "2026-12-24 22:32 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   }
 ]
