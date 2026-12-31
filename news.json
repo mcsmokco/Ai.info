@@ -1,5 +1,23 @@
 [
   {
+    "cat": "business",
+    "tag": "أعمال AI",
+    "title": "AI is coming up with math that even experts find strange",
+    "text": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "date": "2026-12-31 19:27 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+    "cat": "tools",
+    "tag": "أدوات AI",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "date": "2026-12-31 18:30 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
+  {
     "cat": "tools",
     "tag": "أدوات AI",
     "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -142,23 +160,5 @@
     "date": "2026-12-27 14:50 UTC",
     "source": "Google DeepMind",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "text": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-    "date": "2026-12-26 21:30 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-    "cat": "business",
-    "tag": "أعمال AI",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "text": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "date": "2026-12-26 18:25 UTC",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   }
 ]
