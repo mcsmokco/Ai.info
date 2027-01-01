@@ -2,6 +2,15 @@
   {
     "cat": "business",
     "tag": "أعمال AI",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "text": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "date": "2027-01-01 18:00 UTC",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+  },
+  {
+    "cat": "business",
+    "tag": "أعمال AI",
     "title": "AI is coming up with math that even experts find strange",
     "text": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
     "date": "2026-12-31 19:27 UTC",
@@ -151,14 +160,5 @@
     "date": "2026-12-27 17:00 UTC",
     "source": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-  },
-  {
-    "cat": "tools",
-    "tag": "أدوات AI",
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "text": "خبر جديد من مصدر موثوق في مجال الذكاء الاصطناعي.",
-    "date": "2026-12-27 14:50 UTC",
-    "source": "Google DeepMind",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   }
 ]
